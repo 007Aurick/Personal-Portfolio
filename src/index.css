@@ -13,11 +13,14 @@
 html {
   scroll-behavior: smooth;
   zoom: 1.25;
+  /* vh ignores zoom, so divide it back out or every page overflows. */
+  --page-height: calc(100vh / 1.25);
 }
 
 @media (max-width: 820px), (max-device-width: 932px) {
   html {
     zoom: 1;
+    --page-height: 100vh;
   }
 }
 

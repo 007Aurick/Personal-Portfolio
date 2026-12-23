@@ -1,12 +1,14 @@
 import React, { useEffect, useState } from 'react';
 
-const STORAGE_KEY = 'aurick-theme';
+// Only written on click. The old 'aurick-theme' key was saved on every visit,
+// so it can't tell a real choice from the old light default.
+const STORAGE_KEY = 'aurick-theme-choice';
 
 function readTheme() {
   try {
-    return localStorage.getItem(STORAGE_KEY) === 'carbon' ? 'carbon' : 'paper';
+    return localStorage.getItem(STORAGE_KEY) === 'paper' ? 'paper' : 'carbon';
   } catch (err) {
-    return 'paper';
+    return 'carbon';
   }
 }
 
@@ -21,12 +23,17 @@ export default function ThemeSwitch() {
 
   useEffect(() => {
     applyTheme(theme);
+  }, [theme]);
+
+  const toggle = () => {
+    const next = dark ? 'paper' : 'carbon';
+    setTheme(next);
     try {
-      localStorage.setItem(STORAGE_KEY, theme);
+      localStorage.setItem(STORAGE_KEY, next);
     } catch (err) {
       /* ignore private browsing */
     }
-  }, [theme]);
+  };
 
   return (
     <button
@@ -35,7 +42,7 @@ export default function ThemeSwitch() {
       aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
       aria-pressed={dark}
       title={dark ? 'Light mode' : 'Dark mode'}
-      onClick={() => setTheme(dark ? 'paper' : 'carbon')}
+      onClick={toggle}
     >
       {dark ? (
         <svg viewBox="0 0 24 24" aria-hidden="true">

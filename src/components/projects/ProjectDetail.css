@@ -88,7 +88,7 @@
 
 .project-detail__title {
   font-size: 1.45rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.2;
   color: var(--text);
@@ -112,7 +112,7 @@
   text-transform: uppercase;
   color: var(--text-muted);
   margin-bottom: 0.55rem;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .project-detail__tech-list {
@@ -151,7 +151,7 @@
   background: var(--accent);
   color: var(--on-accent);
   font-size: 0.85rem;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
   transition: background var(--transition);
 }
@@ -181,7 +181,7 @@
   text-transform: uppercase;
   color: var(--text-muted);
   margin-bottom: 0.5rem;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .project-detail__section-body {
@@ -207,7 +207,7 @@
   position: absolute;
   left: 0;
   color: var(--accent);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 @media (max-width: 767px) {

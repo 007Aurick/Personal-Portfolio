@@ -1,15 +1,19 @@
 import React from 'react';
-import { NavLink } from 'react-router-dom';
-import { RESUME_PDF } from '../../data/siteContent';
+import { Link, NavLink } from 'react-router-dom';
+import { RESUME_PDF, SITE_ABOUT } from '../../data/siteContent';
 import ThemeSwitch from './ThemeSwitch';
-import WebringEmbed from './WebringEmbed';
 import './SiteLayout.css';
 
-export default function SiteLayout({ children }) {
+export default function SiteLayout({ children, home = false }) {
+  // The homepage has no other heading, so the name doubles as its h1.
+  const Brand = home ? 'h1' : 'div';
+
   return (
-    <div className="site-shell">
+    <div className={`site-shell${home ? ' site-shell--home' : ''}`}>
       <header className="site-header">
-        <WebringEmbed />
+        <Brand className="site-brand">
+          <Link to="/">{SITE_ABOUT.name}</Link>
+        </Brand>
         <nav className="site-nav" aria-label="Primary">
           <ThemeSwitch />
           <NavLink

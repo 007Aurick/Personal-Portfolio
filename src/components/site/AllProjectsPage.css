@@ -10,8 +10,8 @@
   display: inline-flex;
   align-items: center;
   margin-bottom: 0.85rem;
-  font-size: 0.92rem;
-  font-weight: 600;
+  font-size: 0.88rem;
+  font-weight: 400;
   color: var(--text-secondary);
   text-decoration: none;
 }
@@ -21,8 +21,8 @@
 }
 
 .all-projects-title {
-  font-size: clamp(1.6rem, 3vw, 2rem);
-  font-weight: 800;
+  font-size: 1.35rem;
+  font-weight: 600;
   letter-spacing: -0.03em;
   margin: 0 0 0.4rem;
   color: var(--text);
@@ -83,7 +83,7 @@
 .all-projects-category {
   font-family: var(--font-mono);
   font-size: 0.62rem;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0.04em;
   color: var(--accent);
   text-transform: uppercase;
@@ -97,7 +97,7 @@
 
 .all-projects-name {
   font-size: 0.95rem;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: -0.015em;
   color: var(--text);
   text-decoration: none;
@@ -125,7 +125,7 @@
 
 .all-projects-link {
   font-size: 0.8rem;
-  font-weight: 650;
+  font-weight: 500;
   color: var(--accent);
   text-decoration: none;
 }
