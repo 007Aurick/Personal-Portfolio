@@ -121,7 +121,7 @@ const RECRUITER_PROJECT_TITLES = {
   'stockfish-irl': 'Stockfish IRL',
   'over-the-shoulder': 'Over the Shoulder',
   telearm: 'TeleARM',
-  'robot-basketball-shooter': 'Robot Basketball Shooter',
+  'robot-basketball-shooter': 'G1 Humanoid Actions',
 };
 
 function getRecruiterCtaLabel(slug) {
