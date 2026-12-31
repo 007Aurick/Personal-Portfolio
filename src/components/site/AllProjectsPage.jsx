@@ -12,7 +12,7 @@ const CARD_LINES = {
   'over-the-shoulder': 'Grades your work on paper live and projects hints.',
   'breast-cancer-cell-detection': 'YOLO + Grad-CAM tumor detection on mammograms.',
   telearm: 'Autonomous warehouse forklift in ROS 2.',
-  'robot-basketball-shooter': 'Unitree G1 free throws in MuJoCo.',
+  'robot-basketball-shooter': 'Unitree G1 skills in MuJoCo: shooting, IK, and RL.',
   'vent-buddy': 'Voice assistant that writes a next-step report.',
   'hand-gesture-computer-control': 'Touchless cursor control from hand landmarks.',
 };
