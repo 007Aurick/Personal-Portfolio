@@ -3,6 +3,8 @@ import { BrowserRouter as Router, Navigate, Route, Routes, useLocation } from 'r
 import HomePage from './components/site/HomePage';
 import ResumePage from './components/site/ResumePage';
 import AllProjectsPage from './components/site/AllProjectsPage';
+import WritingPage from './components/site/WritingPage';
+import WritingPostPage from './components/site/WritingPostPage';
 import ProjectDetail from './components/projects/ProjectDetail';
 import RecruitersPage from './components/recruiters/RecruitersPage';
 import SignatureIntro, { shouldPlaySignatureIntro } from './components/site/SignatureIntro';
@@ -21,6 +23,8 @@ function AppRoutes() {
         <Route path="/" element={<HomePage />} />
         <Route path="/resume" element={<ResumePage />} />
         <Route path="/projects" element={<AllProjectsPage />} />
+        <Route path="/writing" element={<WritingPage />} />
+        <Route path="/writing/:slug" element={<WritingPostPage />} />
         <Route path="/projects/:slug" element={<ProjectDetail />} />
         <Route path="/recruiters" element={<RecruitersPage />} />
         <Route path="/contact" element={<Navigate to="/" replace />} />

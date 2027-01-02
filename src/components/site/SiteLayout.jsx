@@ -25,6 +25,14 @@ export default function SiteLayout({ children, home = false }) {
           >
             Projects
           </NavLink>
+          <NavLink
+            to="/writing"
+            className={({ isActive }) =>
+              `site-nav-link${isActive ? ' is-active' : ''}`
+            }
+          >
+            Writing
+          </NavLink>
           <a
             href={RESUME_PDF}
             className="site-nav-link site-nav-link--accent"

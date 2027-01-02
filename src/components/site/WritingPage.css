@@ -1,0 +1,134 @@
+.writing-index {
+  max-width: 42rem;
+  padding-top: 0.6rem;
+}
+
+.writing-index-title {
+  margin: 0 0 1.4rem;
+  font-family: var(--font-serif, 'Instrument Serif', Georgia, serif);
+  font-size: 2.4rem;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.writing-index-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.writing-index-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.writing-index-name {
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.writing-index-link:hover .writing-index-name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.writing-index-meta,
+.writing-index-dek,
+.writing-post-meta,
+.writing-photo figcaption {
+  color: var(--text-muted);
+}
+
+.writing-index-meta {
+  font-size: 0.85rem;
+}
+
+.writing-index-dek {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+}
+
+.writing-post {
+  max-width: 40rem;
+  padding: 0.4rem 0 2rem;
+}
+
+.writing-back {
+  display: inline-flex;
+  margin-bottom: 1.5rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.writing-back:hover {
+  color: var(--text);
+}
+
+.writing-post-title {
+  margin: 0;
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: clamp(2.3rem, 5vw, 3.1rem);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.writing-post-meta {
+  margin: 0.7rem 0 1.6rem;
+  font-size: 0.9rem;
+}
+
+.writing-post p {
+  margin: 0 0 1rem;
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.writing-section {
+  margin-top: 2.1rem;
+}
+
+.writing-section h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.writing-subsection {
+  margin-top: 1.45rem;
+}
+
+.writing-subsection h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.writing-photo {
+  margin: 1.2rem 0 1.4rem;
+}
+
+.writing-photo img {
+  width: 100%;
+  border-radius: 8px;
+  background: var(--media);
+}
+
+.writing-photo figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.82rem;
+}
