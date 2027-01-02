@@ -105,7 +105,7 @@ export const WRITING_POSTS = [
               "Icl, I was mostly just excited to be in SF, this was the goal of my entire 2026. It may have not been an internship, but it was a chance to explore new tech and meet new people."
             ],
             
-            photos: [{src: "/SF2.jpg", alt: "San Francisco", caption: "San Francisco"}, {src: "/chess.jpg", alt: "MagnusBot", caption: "MagnusBot"}],
+            photos: [{src: "/SF2.jpg", alt: "San Francisco", caption: "San Francisco"}, {src: "/Chess.jpg", alt: "MagnusBot", caption: "MagnusBot"}],
           },
          
           {
